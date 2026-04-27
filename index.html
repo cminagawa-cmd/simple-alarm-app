@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Alarm</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Alarm</h1>
+
+    <div class="clock" id="clock">--:--:--</div>
+
+    <div class="form">
+      <input type="time" id="alarmTime" step="1">
+      <button id="setBtn">セット</button>
+    </div>
+
+    <ul class="alarms" id="alarmList"></ul>
+
+    <p class="status" id="status">アラームをセットしてください</p>
+
+    <audio id="alarmSound" loop>
+      <source src="https://cdn.jsdelivr.net/gh/anars/blank-audio/250-milliseconds-of-silence.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="modal" id="modal" hidden>
+      <div class="modal-card">
+        <p>⏰ アラーム</p>
+        <button id="stopBtn">停止</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
